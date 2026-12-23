@@ -16,7 +16,7 @@ let userEmail;
 const id = Symbol('123')
 const anotherId = Symbol('123')
 
-console.log(id === anotherId);
+// console.log(id === anotherId);
 //const bigNumber = 34565435766554356754n
 
 const heros = ["shaktiman","nagraj","doga"]
@@ -29,6 +29,28 @@ const myFunction = function(){
     console.log("hello world");
 }
 
-console.log(typeof anotherId);
+// console.log(typeof anotherId);
 
 
+// +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// stack(primitive), Heap(non primitive)
+
+let myYoutubename = "hiteshchoudharydotcom"
+
+let anothername = myYoutubename
+anothername = "chaiaurcode"
+
+// console.log(myYoutubename);
+// console.log(anothername);
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+
+let userTwo = userOne
+
+userTwo.email = "hitesh@google.com"
+
+console.log(userOne.email);
+console.log(userTwo.email); 
